@@ -1,4 +1,4 @@
-![Platform](https://img.shields.io/badge/platform-Windows-blue) [![Release](https://img.shields.io/badge/Release-V1.66-fc1ba6)](https://github.com/yoons100/ndi-ptz-controller/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/yoons100/ndi-ptz-controller/blob/main/LICENSE)
+![Platform](https://img.shields.io/badge/platform-Windows-blue) [![Release](https://img.shields.io/badge/Release-V1.67-fc1ba6)](https://github.com/yoons100/ndi-ptz-controller/releases) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/yoons100/ndi-ptz-controller/blob/main/LICENSE)
 # <img width="40" height="40" alt="ndi" src="https://github.com/user-attachments/assets/4e51216c-2e5a-4e66-8739-1143695a5e4a" /> NDI PTZ Controller  
 ```
  When you run this app for the first time, you may see a warning because it is not digitally signed.  
@@ -104,8 +104,7 @@ To create a shortcut for an installed app:
 The created shortcut can be placed on the desktop or added to the Startup folder for automatic launch.  
 
 ---
-<img width="918" height="712" alt="PTZ01" src="https://github.com/user-attachments/assets/b7756d67-b146-4872-a760-5e1b7d309fab" />
-
+<img width="900" height="638" alt="ptz_capture" src="https://github.com/user-attachments/assets/faafa279-7acc-4617-880e-4a703346e622" />
 ---
 
 # NDI PTZ Controller
