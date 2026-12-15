@@ -104,9 +104,9 @@ To create a shortcut for an installed app:
 The created shortcut can be placed on the desktop or added to the Startup folder for automatic launch.  
 
 ---
-<img width="900" height="638" alt="ptz_capture" src="https://github.com/user-attachments/assets/faafa279-7acc-4617-880e-4a703346e622" />
----
+<img width="900" height="638" alt="ptz_capture" src="https://github.com/user-attachments/assets/faafa279-7acc-4617-880e-4a703346e622" /> 
 
+---
 # NDI PTZ Controller
 ```
  이 앱을 처음 실행할때 서명되지 않은 앱으로 경고가 뜰 수 있습니다.  
